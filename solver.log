@@ -1,0 +1,22 @@
+=== Processing URL: https://tds-llm-analysis.s-anand.net/demo ===
+Audio URL found: None
+=== Processing URL: https://tds-llm-analysis.s-anand.net/demo-scrape?email=22f3002140%40ds.study.iitm.ac.in&id=13422 ===
+Audio URL found: None
+=== Processing URL: https://tds-llm-analysis.s-anand.net/demo-audio?email=22f3002140%40ds.study.iitm.ac.in&id=13424 ===
+Audio URL found: https://tds-llm-analysis.s-anand.net/demo-audio.opus
+Downloading audio from: https://tds-llm-analysis.s-anand.net/demo-audio.opus to C:\Users\RAMYAS~1\AppData\Local\Temp\tmppipdc0w6\demo-audio.opus
+Audio file downloaded successfully, size: 13007 bytes
+Transcription URL: https://api.openai.com/v1/audio/transcriptions
+Posting audio transcription request (attempt 1/3) to: https://api.openai.com/v1/audio/transcriptions
+Transcription response status: 429
+Rate limited (429). Waiting 5 seconds before retry...
+Posting audio transcription request (attempt 2/3) to: https://api.openai.com/v1/audio/transcriptions
+Transcription response status: 429
+Rate limited (429). Waiting 10 seconds before retry...
+Posting audio transcription request (attempt 3/3) to: https://api.openai.com/v1/audio/transcriptions
+Transcription response status: 429
+Rate limit exceeded after 3 attempts
+Transcribed result: None
+Audio transcription failed or returned None for https://tds-llm-analysis.s-anand.net/demo-audio?email=22f3002140%40ds.study.iitm.ac.in&id=13424
+=== Processing URL: https://tds-llm-analysis.s-anand.net/demo ===
+Audio URL found: None
